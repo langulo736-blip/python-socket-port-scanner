@@ -83,4 +83,4 @@ Only scan hosts you own or have explicit permission to test. Scanning other syst
 
 ## Author
 
-Your Name - Course Name - Date
+Lazaro R. Angulo - CYB 333 Security Automation - Nov 28, 2026
